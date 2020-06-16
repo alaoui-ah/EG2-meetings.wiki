@@ -1,4 +1,5 @@
-Welcome to the EG2-meetings wiki!
+List of EG2 meetings
+<br>
         <li> <a href="https://www.jlab.org/Hall-B/general/thesis/Dupre_thesis.pdf" rel="noopener noreferrer" target="_blank">           Quark Fragmentation and Hadron Formation in Nuclear Matter</a>, Raphael Dupre (Hadronization)</li>
 
 <li> <a href="https://indico.cern.ch/event/386305/"> 7 April 2015 </a> </li>
